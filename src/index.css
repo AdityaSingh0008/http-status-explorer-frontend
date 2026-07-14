@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    color:#F8FAFC;
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(circle at 15% 20%, rgba(59,130,246,.12), transparent 30%),
+    radial-gradient(circle at 85% 80%, rgba(139,92,246,.10), transparent 35%),
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,.02), transparent 60%),
+    linear-gradient(180deg,#020617 0%,#0F172A 50%,#111827 100%);
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.container{
+    width:min(1200px,92%);
+    margin:auto;
+    padding:45px 0;
+}
+
+button{
+    background:#2563EB;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:12px 22px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:all .25s ease;
+}
+
+button:hover{
+    background:#3B82F6;
+    transform:translateY(-2px);
+    box-shadow:0 12px 25px rgba(37,99,235,.35);
+}
+
+input,
+select{
+    width:100%;
+    padding:14px 18px;
+    background:rgba(30,41,59,.75);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:14px;
+    color:white;
+    font-size:15px;
+    outline:none;
+    transition:all .25s ease;
+}
+
+input::placeholder{
+    color:#94A3B8;
+}
+
+input:focus,
+select:focus{
+    border-color:#3B82F6;
+    box-shadow:0 0 0 4px rgba(59,130,246,.18);
+}
+
+.card{
+    background:rgba(30,41,59,.65);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:24px;
+
+    box-shadow:
+    0 10px 40px rgba(0,0,0,.35);
+
+    transition:all .3s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.45);
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0F172A;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#334155;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#475569;
+}
+
+::selection{
+    background:#2563EB;
+    color:white;
+}
